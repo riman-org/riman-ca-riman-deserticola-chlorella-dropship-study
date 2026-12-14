@@ -858,5 +858,9 @@
       ],
       "conclusion": "L'étude conclut que, bien que les formulations Déserticole™ et Fermentation de Chlorella de RIMAN Skincare offrent des bénéfices validés cliniquement, notamment en matière d'hydratation et de réduction des nœuds, le modèle de drop-shipping à zéro stock fait face à des vents contraires importants au Canada en raison d'une faible confiance envers la marque et d'inefficacités perçues des prix. Le NPS négatif (-33,5) souligne la nécessité de mécanismes robustes de construction de la confiance. Le succès dépend de la capacité à outiller les planificateurs indépendants avec des données cliniques normalisées et faciles à digérer (spécifiquement la métrique d'hydratation de +59,02 %) et à optimiser l'expérience d'essai via des formats standard à usage unique. En faisant évoluer le récit marketing des simples affirmations de concentration d'ingrédients vers des résultats sensoriels démontrables et en garantissant des politiques de retour fluides, RIMAN peut améliorer les taux d'adoption tant chez les professionnels B2B que chez les consommateurs prudents du marché canadien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
